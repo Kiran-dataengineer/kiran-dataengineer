@@ -3,8 +3,8 @@
 <!--
 **Kiran-dataengineer
 
- ## Data Engineer| AI/ML Enginner | Data Analyst | Data Scientist |
- # Experienced in 
+ ##Data Engineer| AI/ML Enginner | Data Analyst | Data Scientist |
+ #Experienced in 
   -Python
   -SQL
   -Spark
@@ -21,12 +21,12 @@
   -reddykiran0828@gmail.com
   -LinkedIn: https://www.linkedin.com/in/sai-kiran-reddy-arragari-988038293
 
---## Featured Projects
+--##Featured Projects
 
-### Healthcare Real-Time Data Pipeline
+###Healthcare Real-Time Data Pipeline
     -Kafka + Spark + Snowflake + Airflow
 
-### Customer Churn Prediction
+###Customer Churn Prediction
     -Python + MLflow + FastAPI
 
 
