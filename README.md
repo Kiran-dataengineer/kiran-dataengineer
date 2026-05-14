@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi I Am Sai Kiran Reddy
 
 <!--
-**Kiran-dataengineer/kiran-dataengineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Kiran-dataengineer
 
-Here are some ideas to get you started:
+ ## Data Engineer| AI/ML Enginner | Data Analyst | Data Scientist |
+ # Experienced in 
+  -Python
+  -SQL
+  -Spark
+  -Kafka
+  -snowflake 
+  -Numpy
+  -TensorFlow
+  -NLP
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 I’m currently working on Architect and maintaining cloud native ETL pipeline in UHS
+- 🌱 I’m currently learning more advanced Technologies and Tools
+- 🤔 I’m looking for more job opportunities 
+- 📫 How to reach me: 
+  -reddykiran0828@gmail.com
+  -LinkedIn: https://www.linkedin.com/in/sai-kiran-reddy-arragari-988038293
+
+--## Featured Projects
+
+### Healthcare Real-Time Data Pipeline
+    -Kafka + Spark + Snowflake + Airflow
+
+### Customer Churn Prediction
+    -Python + MLflow + FastAPI
+
+
