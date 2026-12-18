@@ -2,7 +2,7 @@
 
 **Data Engineer | Snowflake | Databricks | PySpark | Airflow | AWS | Azure | GCP**
 
-🏥 7+ years building data platforms across healthcare and financial services — EHR, claims, and multi-terabyte transaction data
+🏥 6+ years building data platforms across healthcare and financial services — EHR, claims, and multi-terabyte transaction data
 
 ⚙️ Hands-on with batch and streaming ETL/ELT pipelines, Delta Lake, CDC, and medallion architecture
 
@@ -33,10 +33,7 @@
 
 ## 🏅 Certifications
 
-- Databricks Certified Data Engineer Associate ✅
-- Microsoft Certified: Azure Data Engineer Associate ✅
 - AWS Certified Data Engineer – Associate ✅
-- Google Professional Data Engineer ✅
 
 ---
 
